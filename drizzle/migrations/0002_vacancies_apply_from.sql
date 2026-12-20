@@ -1,0 +1,1 @@
+ALTER TABLE public.vacancies ADD COLUMN apply_from date;
